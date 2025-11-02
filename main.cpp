@@ -62,10 +62,10 @@ public:
         C = 70;
     }
 
-    void print_info (Figure* figure) {
+    void print_info (Figure* figure) override {
         std::cout << figure->getName() << std::endl;
-        std::cout << "Стороны: " << "a=" << figure->getA() << " " << "b=" << figure->getB() << " " << "c=" << figure->getC() << std::endl;
-        std::cout << "Углы: " << "A=" << figure->get_a() << " " << "B=" << figure->get_b() << " " << "C=" << figure->get_c() << std::endl;
+        std::cout << "Стороны: " << "a=" << figure->getA() << " b=" << figure->getB() << " c=" << figure->getC() << std::endl;
+        std::cout << "Углы: " << "A=" << figure->get_a() << " B=" << figure->get_b() << " C=" << figure->get_c() << std::endl;
     };
 };
 
@@ -84,10 +84,10 @@ public:
         D = 80;
     }
 
-    void print_info (Figure* figure) {
+    void print_info (Figure* figure) override {
         std::cout << figure->getName() << std::endl;
-        std::cout << "Стороны: " << "a=" << figure->getA() << " " << "b=" << figure->getB() << " " << "c=" << figure->getC() << " " << "d=" << figure->getD() << std::endl;
-        std::cout << "Углы: " << "A=" << figure->get_a() << " " << "B=" << figure->get_b() << " " << "C=" << figure->get_c() << " " << "D=" << figure->get_d() << std::endl;
+        std::cout << "Стороны: " << "a=" << figure->getA() << " b=" << figure->getB() << " c=" << figure->getC() << " d=" << figure->getD() << std::endl;
+        std::cout << "Углы: " << "A=" << figure->get_a() << " B=" << figure->get_b() << " C=" << figure->get_c() << " D=" << figure->get_d() << std::endl;
     };
 };
 
